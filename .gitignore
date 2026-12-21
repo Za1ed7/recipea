@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+*.token
+
+# Datasets and generated embeddings
+.data/
+data/List_of_Recipes.csv
+cache/
+*.npy
+*.npz
+*.pkl
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

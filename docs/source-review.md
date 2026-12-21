@@ -1,0 +1,7 @@
+# Source review and reconstruction notes
+
+The supplied report contains a description of a Telegram recipe bot and an appendix with a partial semantic-search listing. It describes `python-telegram-bot` 20.x, `pandas`, `SentenceTransformer`, PyTorch and a local `search_alg.py` module. It also describes `/start`, text-message handling, recipe navigation, callback buttons and long-message pagination.
+
+The uploaded report did not include the full Telegram application source, the `List_of_Recipes.csv` dataset, or the generated `recipe_embeddings.pkl` cache. The code listing also contains formatting/indentation damage in the extracted conditional expression, references multiple legacy ingredient column spellings, and comments out the embedding-generation block while still opening the pickle cache. Therefore, a clean, modular implementation has been reconstructed from the documented behavior rather than presenting the incomplete appendix as a directly runnable original application.
+
+The repository preserves the supported core: Telegram search, multilingual sentence embeddings, weighted recipe text, cosine ranking, top-five results, and navigation through recipes and long instructions. Features such as user-preference learning, dietary personalization, A/B tests, vector databases and social sharing are mentioned as goals or future possibilities in the report, but are not claimed as implemented here.
