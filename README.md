@@ -18,6 +18,40 @@ RecipeA is a Telegram bot that searches a recipe collection using natural-langua
 - Dataset/model-aware embedding cache stored as NumPy arrays without pickle loading.
 - Small demonstration dataset included.
 
+## Visual evidence
+
+The following images are retained from the project report and linked to the feature or workflow they illustrate. The dataset charts reproduce the report's analysis and were not recalculated from the small demonstration dataset in this repository.
+
+### Dataset analysis
+
+The first chart summarizes the distribution of ingredient counts per recipe; the second shows the distribution of instruction lengths.
+
+![Ingredient-count distribution from the source report](docs/evidence/01-ingredient-count-distribution.png)
+
+![Instruction-length distribution from the source report](docs/evidence/02-instruction-length-distribution.png)
+
+### Semantic-search workflow
+
+This diagram illustrates the query-to-embedding and cosine-similarity ranking flow used to find relevant recipes.
+
+![Recipe semantic-search workflow](docs/evidence/03-search-workflow.jpg)
+
+### Telegram bot interface and recipe results
+
+The welcome capture shows the bot entry point. The remaining captures show example cherry-pie results and the long-instructions view.
+
+![RecipeA Telegram welcome interaction](docs/evidence/04-telegram-welcome.png)
+
+![Summer cherry-pie result](docs/evidence/05-summer-cherry-pie.png)
+
+![Cottage-cheese cherry-pie result](docs/evidence/06-cottage-cheese-cherry-pie.png)
+
+![Recipe instructions view](docs/evidence/07-recipe-instructions.png)
+
+![Viennese cherry-pie result](docs/evidence/08-viennese-cherry-pie.png)
+
+![Sponge cherry-pie result](docs/evidence/09-sponge-cherry-pie.png)
+
 ## Project structure
 
 ```text
