@@ -1,5 +1,9 @@
 # RecipeA
 
+[![Tests](https://github.com/Za1ed7/recipea/actions/workflows/tests.yml/badge.svg)](https://github.com/Za1ed7/recipea/actions/workflows/tests.yml)
+![CI Python](https://img.shields.io/badge/CI%20Python-3.12-blue?logo=python&logoColor=white)
+[![License](https://img.shields.io/github/license/Za1ed7/recipea?label=license)](https://github.com/Za1ed7/recipea/blob/main/LICENSE)
+
 **Author:** `Za1ed7`
 **Project type:** Telegram recipe discovery bot
 **Language:** Python
